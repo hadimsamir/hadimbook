@@ -20,7 +20,7 @@
     "jsonwebtoken": "^8.5.1",
     "lodash": "^4.17.11",
     "mongoose": "^5.7.0",
-    "nodemailer": "^6.2.1",
+    "nodemailer": "^7.0.11",
     "subscriptions-transport-ws": "^0.9.16",
     "uuid": "^3.3.2"
   },
